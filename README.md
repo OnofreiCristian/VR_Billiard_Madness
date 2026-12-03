@@ -18,7 +18,7 @@ InventoryManager - spawns the clicked item at the SpawnPoint
 InventoryUI - creates buttons dynamically and connects them to the Manager
 ItemButton - button template
 
-Lab 8/9 Progress - 
+Lab 8/9 Progress - Link to video: https://drive.google.com/file/d/1FO8kTTfQnjW_mo9p742e_xpDyk_ndmLx/view?usp=sharing 
 Modeled and added billiard balls that are to-scale with real ones;
 Added hands as controllers with grip animations;
 Attached the Inventory to the player's left hand - you can press X on the left controller or M on the keyboard to open the inventory and spawn it;

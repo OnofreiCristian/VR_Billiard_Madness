@@ -23,3 +23,6 @@ Modeled and added billiard balls that are to-scale with real ones;
 Added hands as controllers with grip animations;
 Attached the Inventory to the player's left hand - you can press X on the left controller or M on the keyboard to open the inventory and spawn it;
 Added pocket logic that detects when a ball goes in, despawns it and gives score;
+
+Lab 10 Progress - [Link to video](https://drive.google.com/file/d/1QIo4gSv1VOH5sxdZFpoB4Gp6MS-kuKyk/view?usp=sharing)
+Improved pool cue VR grabbing and physics so the cue snaps directly to the hand's attach point and reliably registers fast swings (Continuous Dynamic collision detection); Added moody pool-hall lighting with an overhead table spotlight, colored accent lights, and post-processing bloom; Implemented an arcade combo scoring system (ScoreManager) with a visor-mounted World Space HUD showing total score, live style feed, and multipliers.

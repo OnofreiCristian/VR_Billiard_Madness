@@ -18,14 +18,14 @@ public class BallCollisionTracker : MonoBehaviour
         if (collision.gameObject.CompareTag("Wall"))
         {
             lastHitTime = Time.time;
-            ScoreManager.Instance?.AddScore(wallHitPoints);
+            ScoreManager.Instance?.TriggerScore("WallHit");
         }
         else if (collision.gameObject.CompareTag("PoolBall"))
         {
             if (gameObject.GetEntityId() < collision.gameObject.GetEntityId())
             {
                 lastHitTime = Time.time;
-                ScoreManager.Instance?.AddScore(ballHitPoints);
+                ScoreManager.Instance?.TriggerScore("BallHit");
             }
         }
     }

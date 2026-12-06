@@ -22,7 +22,7 @@ public class Pocket : MonoBehaviour
             rb.AddForce((Vector3.up + transform.forward) * 5f, ForceMode.Impulse);
             return;
         }
-        ScoreManager.Instance.AddScore(10);
+        ScoreManager.Instance.TriggerScore("BallPocketed");
         StartCoroutine(PocketBallRoutine(other.gameObject, rb));
     }
     

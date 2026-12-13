@@ -9,6 +9,14 @@ public class BallCollisionTracker : MonoBehaviour
     private float hitCooldown = 0.1f;
     private float lastHitTime = -1f;
 
+    private Rigidbody rb;
+
+    private void Start()
+    {
+        rb = GetComponent<Rigidbody>();
+        rb.Sleep();
+    }
+
     private void OnCollisionEnter(Collision collision)
     {
         if (CompareTag("PocketedBall")) return;

@@ -289,7 +289,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15426993
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.z
@@ -328,6 +328,10 @@ PrefabInstance:
       value: Balls (9)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_TagString
       value: PoolBall
       objectReference: {fileID: 0}
@@ -364,7 +368,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15426993
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.z
@@ -401,6 +405,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_Name
       value: Balls (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_TagString
@@ -658,7 +666,7 @@ Transform:
   m_GameObject: {fileID: 192887100}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.27604997, y: 1.146, z: -5.35735}
+  m_LocalPosition: {x: 0.178, y: 1.271, z: -5.35735}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -670,6 +678,7 @@ Transform:
   - {fileID: 390549094}
   - {fileID: 1643356198}
   - {fileID: 535839139}
+  - {fileID: 1530417229}
   - {fileID: 1109887400}
   - {fileID: 1346683087}
   - {fileID: 1870807031}
@@ -693,7 +702,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15426993
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.z
@@ -730,6 +739,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_Name
       value: Balls (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_TagString
@@ -810,7 +823,7 @@ Rigidbody:
   m_GameObject: {fileID: 281238145}
   serializedVersion: 5
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 0.25
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -847,7 +860,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.028
+  m_Radius: 0.026
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &281238149
 MonoBehaviour:
@@ -891,7 +904,7 @@ Transform:
   m_GameObject: {fileID: 312074865}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: -1.004, y: -0.00000023841858, z: -2}
+  m_LocalPosition: {x: -1.004, y: 0, z: -2}
   m_LocalScale: {x: 100, y: 100, z: 100}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -976,6 +989,75 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -629719859055844128, guid: 8d111197891d98640b5db011624186f5, type: 3}
+--- !u!1 &313016138
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 313016139}
+  - component: {fileID: 313016140}
+  - component: {fileID: 313016141}
+  m_Layer: 0
+  m_Name: OutOfBoundsZone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &313016139
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 313016138}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.5, y: -0.775, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2082243550}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &313016140
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 313016138}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 4, y: 0.2, z: 9}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &313016141
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 313016138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 544ac7cb1da0da24b879b4ec53d51971, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TableBoundsRespawn
+  respawnPoint: {fileID: 1478529988}
+  spawnRadius: 0.15
+  maxRespawnSpeed: 4
 --- !u!1 &353585791
 GameObject:
   m_ObjectHideFlags: 0
@@ -1061,7 +1143,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15426993
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1098,6 +1180,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_Name
       value: Balls (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_TagString
@@ -1881,7 +1967,7 @@ Rigidbody:
   m_GameObject: {fileID: 530561934}
   serializedVersion: 5
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 0.25
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -1918,7 +2004,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.028
+  m_Radius: 0.026
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &530561938
 MonoBehaviour:
@@ -1948,7 +2034,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15426993
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1985,6 +2071,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_Name
       value: Balls (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_TagString
@@ -2518,7 +2608,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15426993
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2557,6 +2647,10 @@ PrefabInstance:
       value: Balls (5)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_TagString
       value: PoolBall
       objectReference: {fileID: 0}
@@ -2593,7 +2687,7 @@ Rigidbody:
   m_GameObject: {fileID: 625471103}
   serializedVersion: 5
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 0.25
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -2630,7 +2724,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.028
+  m_Radius: 0.026
   m_Center: {x: 0.026, y: 0, z: 0}
 --- !u!114 &625471107
 MonoBehaviour:
@@ -2772,7 +2866,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15426993
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2809,6 +2903,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_Name
       value: Balls (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_TagString
@@ -3697,7 +3795,7 @@ Rigidbody:
   m_GameObject: {fileID: 820995531}
   serializedVersion: 5
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 0.25
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -3734,7 +3832,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.028
+  m_Radius: 0.026
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &820995535
 MonoBehaviour:
@@ -3827,7 +3925,7 @@ Transform:
   m_GameObject: {fileID: 834971454}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: -1.004, y: -0.00000023841858, z: -2}
+  m_LocalPosition: {x: -1.004, y: 0, z: -2}
   m_LocalScale: {x: 100, y: 100, z: 100}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4080,7 +4178,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15426993
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4119,6 +4217,10 @@ PrefabInstance:
       value: Balls (3)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_TagString
       value: PoolBall
       objectReference: {fileID: 0}
@@ -4150,7 +4252,7 @@ Rigidbody:
   m_GameObject: {fileID: 24207604}
   serializedVersion: 5
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 0.25
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -4187,7 +4289,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.028
+  m_Radius: 0.026
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &929706641
 MonoBehaviour:
@@ -4366,7 +4468,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15426993
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4405,6 +4507,10 @@ PrefabInstance:
       value: Balls (4)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_TagString
       value: PoolBall
       objectReference: {fileID: 0}
@@ -4436,7 +4542,7 @@ Rigidbody:
   m_GameObject: {fileID: 31054855}
   serializedVersion: 5
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 0.25
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -4473,7 +4579,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.028
+  m_Radius: 0.026
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1109887404
 MonoBehaviour:
@@ -4503,7 +4609,7 @@ Rigidbody:
   m_GameObject: {fileID: 1115733363}
   serializedVersion: 5
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 0.25
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -4540,7 +4646,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.028
+  m_Radius: 0.026
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1115733367
 MonoBehaviour:
@@ -4870,7 +4976,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15426993
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4909,6 +5015,10 @@ PrefabInstance:
       value: Balls
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_TagString
       value: PoolBall
       objectReference: {fileID: 0}
@@ -4940,7 +5050,7 @@ Rigidbody:
   m_GameObject: {fileID: 922221533}
   serializedVersion: 5
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 0.25
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -4977,7 +5087,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.028
+  m_Radius: 0.026
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1198929484
 MonoBehaviour:
@@ -5156,7 +5266,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15426993
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.z
@@ -5195,6 +5305,10 @@ PrefabInstance:
       value: Balls (8)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_TagString
       value: PoolBall
       objectReference: {fileID: 0}
@@ -5226,7 +5340,7 @@ Rigidbody:
   m_GameObject: {fileID: 1129662924}
   serializedVersion: 5
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 0.25
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -5263,7 +5377,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.028
+  m_Radius: 0.026
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1346683091
 MonoBehaviour:
@@ -5304,7 +5418,7 @@ Transform:
   m_GameObject: {fileID: 1368674048}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: -0.50405085, y: -0.000013947487, z: 0.012611389}
+  m_LocalPosition: {x: -0.50405085, y: 0, z: 0.012611389}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5442,6 +5556,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 170742924}
   m_LocalEulerAnglesHint: {x: 90, y: 90, z: 0}
+--- !u!1 &1435440220 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+  m_PrefabInstance: {fileID: 1530417228}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1439644121
 GameObject:
   m_ObjectHideFlags: 0
@@ -5696,6 +5815,37 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.15
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &1478529987
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1478529988}
+  m_Layer: 0
+  m_Name: RespawnPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1478529988
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1478529987}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.575, y: 0.024999976, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2082243550}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1509998676
 GameObject:
   m_ObjectHideFlags: 0
@@ -5758,6 +5908,143 @@ Transform:
   m_Children: []
   m_Father: {fileID: 685205363}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1530417228
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 192887101}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.39517
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1.01759
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+      propertyPath: m_Name
+      value: WhiteBall
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+      propertyPath: m_TagString
+      value: PoolBall
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1530417231}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1530417230}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1530417232}
+  m_SourcePrefab: {fileID: 100100000, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+--- !u!4 &1530417229 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7e0a86cab43d5644ab1c01b92615b8b1, type: 3}
+  m_PrefabInstance: {fileID: 1530417228}
+  m_PrefabAsset: {fileID: 0}
+--- !u!135 &1530417230
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1435440220}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.026
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!54 &1530417231
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1435440220}
+  serializedVersion: 5
+  m_Mass: 2
+  m_LinearDamping: 0.25
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 2
+--- !u!114 &1530417232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1435440220}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aece8fc589f349f459846f40a031cfee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BallCollisionTracker
+  wallHitPoints: 1
+  ballHitPoints: 2
 --- !u!1 &1569766558
 GameObject:
   m_ObjectHideFlags: 0
@@ -5976,7 +6263,7 @@ Transform:
   m_GameObject: {fileID: 1602282520}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: -1.004, y: -0.00000023841858, z: -2}
+  m_LocalPosition: {x: -1.004, y: 0, z: -2}
   m_LocalScale: {x: 100, y: 100, z: 100}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6075,7 +6362,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15426993
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6114,6 +6401,10 @@ PrefabInstance:
       value: Balls (12)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_TagString
       value: PoolBall
       objectReference: {fileID: 0}
@@ -6145,7 +6436,7 @@ Rigidbody:
   m_GameObject: {fileID: 940664162}
   serializedVersion: 5
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 0.25
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -6182,7 +6473,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.028
+  m_Radius: 0.026
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1643356202
 MonoBehaviour:
@@ -6325,7 +6616,7 @@ Rigidbody:
   m_GameObject: {fileID: 1672161560}
   serializedVersion: 5
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 0.25
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -6362,7 +6653,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.028
+  m_Radius: 0.026
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1672161564
 MonoBehaviour:
@@ -6597,39 +6888,39 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1717954561962503726, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.5614878
+      value: 1.7288946
       objectReference: {fileID: 0}
     - target: {fileID: 1717954561962503726, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.5712944
+      value: 0.58994246
       objectReference: {fileID: 0}
     - target: {fileID: 1717954561962503726, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -4.723506
+      value: -4.6101007
       objectReference: {fileID: 0}
     - target: {fileID: 1717954561962503726, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.19289877
+      value: -0.2149614
       objectReference: {fileID: 0}
     - target: {fileID: 1717954561962503726, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.0020058877
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 1717954561962503726, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.9811636
+      value: 0.9766226
       objectReference: {fileID: 0}
     - target: {fileID: 1717954561962503726, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.010202782
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 1717954561962503726, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 1.192
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1717954561962503726, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -157.755
+      value: 204.826
       objectReference: {fileID: 0}
     - target: {fileID: 1717954561962503726, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -6699,7 +6990,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15426993
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6738,6 +7029,10 @@ PrefabInstance:
       value: Balls (7)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_TagString
       value: PoolBall
       objectReference: {fileID: 0}
@@ -6769,7 +7064,7 @@ Rigidbody:
   m_GameObject: {fileID: 1241935607}
   serializedVersion: 5
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 0.25
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -6806,7 +7101,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.028
+  m_Radius: 0.026
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1775474592
 MonoBehaviour:
@@ -7235,7 +7530,7 @@ Rigidbody:
   m_GameObject: {fileID: 1825486502}
   serializedVersion: 5
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 0.25
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -7272,7 +7567,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.028
+  m_Radius: 0.026
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1825486506
 MonoBehaviour:
@@ -7302,7 +7597,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15426993
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7341,6 +7636,10 @@ PrefabInstance:
       value: Balls (11)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_TagString
       value: PoolBall
       objectReference: {fileID: 0}
@@ -7372,7 +7671,7 @@ Rigidbody:
   m_GameObject: {fileID: 240871997}
   serializedVersion: 5
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 0.25
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -7409,7 +7708,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.028
+  m_Radius: 0.026
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1870807035
 MonoBehaviour:
@@ -7504,7 +7803,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15426993
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7543,6 +7842,10 @@ PrefabInstance:
       value: Balls (1)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b0e87f38ad112e34a9f50640ef583203, type: 3}
       propertyPath: m_TagString
       value: PoolBall
       objectReference: {fileID: 0}
@@ -7574,7 +7877,7 @@ Rigidbody:
   m_GameObject: {fileID: 1759619508}
   serializedVersion: 5
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 0.25
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -7611,7 +7914,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.028
+  m_Radius: 0.026
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1949509207
 MonoBehaviour:
@@ -7794,7 +8097,7 @@ Transform:
   m_GameObject: {fileID: 2082243549}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.02, y: 1.25027, z: -5.992}
+  m_LocalPosition: {x: 1.02, y: 1.25, z: -5.992}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -7805,6 +8108,8 @@ Transform:
   - {fileID: 1439644122}
   - {fileID: 1459426663}
   - {fileID: 353585792}
+  - {fileID: 313016139}
+  - {fileID: 1478529988}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &444532821796231031
@@ -7829,7 +8134,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8242061521583745717, guid: a07a0b14bbf26514792f6aef387f01df, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.2502561
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8242061521583745717, guid: a07a0b14bbf26514792f6aef387f01df, type: 3}
       propertyPath: m_LocalPosition.z

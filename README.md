@@ -26,3 +26,6 @@ Added pocket logic that detects when a ball goes in, despawns it and gives score
 
 Lab 10 Progress - [Link to video](https://drive.google.com/file/d/1QIo4gSv1VOH5sxdZFpoB4Gp6MS-kuKyk/view?usp=sharing)
 Improved pool cue VR grabbing and physics so the cue snaps directly to the hand's attach point and reliably registers fast swings (Continuous Dynamic collision detection); Added moody pool-hall lighting with an overhead table spotlight, colored accent lights, and post-processing bloom; Implemented an arcade combo scoring system (ScoreManager) with a visor-mounted World Space HUD showing total score, live style feed, and multipliers.
+
+Lab 11 Progress - [Link to Video](https://drive.google.com/file/d/1rZLNjoD2DgTLafSPxWl4yePHVrucBDr4/view?usp=sharing)
+Added respawn mechanic when balls hit the floor so they don't despawn / stay on the ground. Added new item, a gun with a laser that sends the balls flying.
